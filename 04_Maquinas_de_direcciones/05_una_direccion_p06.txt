@@ -1,0 +1,25 @@
+; a = b*2 + c/3 - 5
+load b
+mul 2
+store [103]
+load c
+div 3
+add [103]
+sub 5
+store a
+
+; if (a>b && a!=5) x=x+1; else x=x+2;
+      load a
+      sub b
+      jl else
+      jz else
+      load a
+      sub 5
+      jz else
+      load x
+      add x
+      jmp fin
+else: load x
+      mul 2
+      store x
+fin:  halt

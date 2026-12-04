@@ -1,0 +1,12 @@
+; Suma
+LOAD  R1, [100]
+ADD   R1, [101]
+STORE R1, [102]
+HALT
+
+; Resta con salto
+LOAD  R1, [100]
+SUB   R1, [101]
+JZ    205
+STORE R1, [102]
+HALT

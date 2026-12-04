@@ -1,0 +1,22 @@
+; Memoria: m[100]=x  m[101]=a  m[102]=b  m[103]=c
+     load 1
+     store [100]
+     load 1
+     store [101]
+     load 1
+     store [102]
+Ini: load x
+     cmp 100
+     jge Fin
+     load a
+     add b
+     store [103]
+     load b
+     store [101]
+     load c
+     store [102]
+     load x
+     add 1
+     store [100]
+     jmp Ini
+Fin: halt    ; en el apunte la etiqueta Fin no está escrita

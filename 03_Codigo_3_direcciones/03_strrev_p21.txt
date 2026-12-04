@@ -1,0 +1,13 @@
+strrev:
+    len = str_len(str)
+    left = 0
+    right = len - 1
+.start: t1 = left < right
+    ifFalse t1 goto .end
+    tmp = str[left]
+    str[left] = str[right]
+    str[right] = tmp
+    left = left + 1
+    right = right - 1
+    goto .start
+.end: return

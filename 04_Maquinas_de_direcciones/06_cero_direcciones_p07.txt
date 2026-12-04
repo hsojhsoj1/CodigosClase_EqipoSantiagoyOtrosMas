@@ -1,0 +1,33 @@
+; a = b*2 + c/3 - 5
+push b
+push 2
+mul
+push c
+push 3
+div
+add
+push 5
+sub
+pop a
+
+; if (a>b && a!=5) x=x+1; else x=x+2;
+push a
+push b
+sub
+jl else
+jz else
+pop
+push a
+push 5
+sub
+jz else
+pop
+push x
+push 1
+add
+pop x
+pop
+push 2
+push x
+mul
+pop x

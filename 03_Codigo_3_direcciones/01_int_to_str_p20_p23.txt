@@ -1,0 +1,27 @@
+int_to_str:
+    pos = 0
+    t1 = num < 0
+    if false t1 goto L1
+    str[0] = '-'
+    pos = pos + 1
+    num = -num
+
+L1: t2 = num == 0
+    if false t2 goto L2
+    str[pos] = '0'
+    pos = pos + 1
+    goto L3
+
+L2: t3 = num > 0
+    if false t3 goto L3
+    dig = num % 10
+    t4 = dig + '0'
+    str[pos] = t4
+    pos = pos + 1
+    num = num / 10
+    goto L2
+
+L3: str[pos] = '\0'
+    param str
+    call str_rev
+    return

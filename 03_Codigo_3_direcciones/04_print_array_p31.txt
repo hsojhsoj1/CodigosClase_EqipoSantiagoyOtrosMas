@@ -1,0 +1,15 @@
+print_array:
+    i = 0
+begin_print:
+    t1 = i < t
+    ifFalse t1 goto end_print
+    t2 = i * 4
+    t3 = a[t2]
+    param t3
+    call print_int
+    param 2
+    param " "
+    call print_str
+    i = i + 1
+    goto begin_print
+end_print: return

@@ -1,0 +1,25 @@
+; Memoria: m[100]=x  m[101]=a  m[102]=b  m[103]=c
+     push 1
+     pop [100]
+     push 1
+     pop [101]
+     push 1
+     pop [102]
+ini: push x
+     push 100
+     sub
+     jz Fin
+     push a
+     push b
+     add
+     pop [103]
+     push b
+     pop a
+     push c
+     pop b
+     push x
+     push 1
+     add
+     pop [100]
+     jmp ini
+Fin: halt    ; en el apunte la etiqueta Fin no está escrita
