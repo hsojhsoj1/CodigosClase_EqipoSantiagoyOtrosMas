@@ -6,7 +6,7 @@ section .text
 ; @param dir  eax
 scan_int:
     push ebp
-    mov ebp, esi          ; REVISAR: debe ser mov ebp, esp
+    mov ebp, esi         
     ; sys_read
     mov eax, 3
     mov ebx, 0
