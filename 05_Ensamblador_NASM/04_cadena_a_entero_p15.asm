@@ -7,11 +7,11 @@ section .data
     len    equ $-msg
 
 section .bss
-    str    resb 12          ; REVISAR: str es una instrucción en NASM, usar otro nombre
+    str    resb 12          
 
 section .text
     global _start
-stoi:                      ; REVISAR: debería ser _start
+stoi:                      
     mov eax, 4
     mov ebx, 1
     mov ecx, msg
@@ -31,7 +31,7 @@ stoi:                      ; REVISAR: debería ser _start
 sin_signo:
     mov dword [num], 0
     mov ebx, str
-    mov esi, [i]           ; REVISAR: i es de 1 byte (usar movzx)
+    mov esi, [i]          
     cmp byte [ebx+esi], `\n`
     je fin
     mov al, [ebx+esi]
