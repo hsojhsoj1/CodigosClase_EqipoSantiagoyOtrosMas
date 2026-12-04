@@ -22,4 +22,4 @@ ini: push x
      add
      pop [100]
      jmp ini
-Fin: halt    ; en el apunte la etiqueta Fin no está escrita
+Fin: halt    
