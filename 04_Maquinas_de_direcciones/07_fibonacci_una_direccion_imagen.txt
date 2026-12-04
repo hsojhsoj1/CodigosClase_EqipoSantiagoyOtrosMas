@@ -19,4 +19,4 @@ Ini: load x
      add 1
      store [100]
      jmp Ini
-Fin: halt    ; en el apunte la etiqueta Fin no está escrita
+Fin: halt    
