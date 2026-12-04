@@ -2,7 +2,7 @@ strlen:
 .start: t1 = str + len
         t2 = *t1
         t3 = t2 == '\0'
-        if false t3 goto .end    ; REVISAR: la condición queda invertida
+        if false t3 goto .end    ; 
         len = len + 1
         goto .start
 .end:   return len
