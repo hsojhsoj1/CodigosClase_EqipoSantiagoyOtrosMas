@@ -1,5 +1,5 @@
 section .data
-    mensaje db "Hola mundo", 10   ; el final de la línea está cortado en el PDF
+    mensaje db "Hola mundo", 10   
     longitud equ $ - mensaje
 
 section .text
